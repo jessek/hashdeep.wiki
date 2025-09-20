@@ -4,3 +4,7 @@ This is Hashdeep, a set of cross-platform tools to compute hashes, or message di
 
 * 20 Sep 2025 - @jesse is working on a new Rust re-write of the code for [Hashdeep version 5](Version5Rewrite).
 
+## References
+
+* [Frequently Asked Questions](FAQ)
+
